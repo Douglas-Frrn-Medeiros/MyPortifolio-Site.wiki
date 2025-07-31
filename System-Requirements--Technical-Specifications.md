@@ -28,10 +28,6 @@ To interactively showcase my professional abilities, experience, and personal qu
 
 Web Development: React, TypeScript, Vue.js, Three.js
 
-Containerization: Docker
+Infrastructure/DevOps: GitHub Actions (Not Use Yet)
 
-Infrastructure/DevOps: GitHub Actions, Vercel
-
-Deployment:
-
-To be determined.
+Deployment: Netfily
